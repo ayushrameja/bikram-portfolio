@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, type Variants } from "framer-motion";
 import { useLenis } from "lenis/react";
 
 import { useAppStore } from "@/store/store";
@@ -73,7 +73,7 @@ const Nav = () => {
     }
   }, [isHomeRoute, isResumeRoute, setShowExternal]);
 
-  const linkVariants = {
+  const linkVariants: Variants = {
     hidden: { opacity: 0, y: 10 },
     visible: (i: number) => ({
       opacity: 1,
@@ -92,7 +92,7 @@ const Nav = () => {
       animate: {
         opacity: 1,
         y: 0,
-        transition: { delay: enterDelay, duration: 0.32, ease: "easeOut" },
+        transition: { delay: enterDelay, duration: 0.32, ease: "easeOut" as const },
       },
     }),
     [enterDelay],
