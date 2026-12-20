@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import { RESUME } from "@/constants/links";
 
 export default function ResumeContent() {
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -14,7 +14,7 @@ export default function ResumeContent() {
     },
   };
 
-  const iframeVariants = {
+  const iframeVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
@@ -23,7 +23,7 @@ export default function ResumeContent() {
     },
   };
 
-  const sidebarVariants = {
+  const sidebarVariants: Variants = {
     hidden: { opacity: 0, x: -20 },
     visible: {
       opacity: 1,

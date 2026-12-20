@@ -1,14 +1,14 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 
 const StaggeredText = ({ text }: { text: string }) => {
-  const containerVariants = {
+  const containerVariants: Variants = {
     rest: {},
     hover: {},
   };
 
-  const letterVariants = {
+  const letterVariants: Variants = {
     rest: { y: 0 },
     hover: (i: number) => ({
       y: "-1.2em",
